@@ -1,0 +1,232 @@
+[
+  {
+    "t": "2026-12-07T08:52:07.295Z",
+    "event": "start",
+    "live": true,
+    "wallet": "0x22d66bD658ad8b5269998545719941479ef4478d",
+    "attribution": "celo_f41eab517821",
+    "suffix": "0x63656c6f5f663431656162353137383231110080218021802180218021802180218021",
+    "balances": {
+      "CELO": "32.431146598294853188",
+      "USDT": "14.45933",
+      "USDC": "0",
+      "cNGN": "0",
+      "IDRX": "0"
+    },
+    "nonce": 5
+  },
+  {
+    "t": "2026-12-07T08:52:07.405Z",
+    "event": "plan",
+    "step": "approve USDT to Textile reactor",
+    "amount": "5"
+  },
+  {
+    "t": "2026-12-07T08:52:07.619Z",
+    "event": "sent",
+    "label": "approve-usdt-reactor",
+    "txHash": "0x7ff0756b2f0ba811e86aef90a867763d5003fe740e58271501e036da6e36b96b",
+    "celoscan": "https://celoscan.io/tx/0x7ff0756b2f0ba811e86aef90a867763d5003fe740e58271501e036da6e36b96b"
+  },
+  {
+    "t": "2026-12-07T08:52:08.813Z",
+    "event": "confirmed",
+    "label": "approve-usdt-reactor",
+    "txHash": "0x7ff0756b2f0ba811e86aef90a867763d5003fe740e58271501e036da6e36b96b",
+    "celoscan": "https://celoscan.io/tx/0x7ff0756b2f0ba811e86aef90a867763d5003fe740e58271501e036da6e36b96b",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 208
+  },
+  {
+    "t": "2026-12-07T08:52:08.813Z",
+    "event": "plan",
+    "step": "USDT transfer",
+    "to": "contractor-remote-usd",
+    "address": "0x4BA98f11F6dA3d87A3E9840EB21253815206B838",
+    "amount": "1.00"
+  },
+  {
+    "t": "2026-12-07T08:52:08.998Z",
+    "event": "sent",
+    "label": "payout-remote-usdt-1.00",
+    "txHash": "0x0bcc87ab6b40b31dffd73ffc34bc2cef4aaaf74d2a75009e28b1da3744671112",
+    "celoscan": "https://celoscan.io/tx/0x0bcc87ab6b40b31dffd73ffc34bc2cef4aaaf74d2a75009e28b1da3744671112",
+    "amount": "1.00",
+    "token": "USDT",
+    "recipient": "contractor-remote-usd"
+  },
+  {
+    "t": "2026-12-07T08:52:11.040Z",
+    "event": "confirmed",
+    "label": "payout-remote-usdt-1.00",
+    "txHash": "0x0bcc87ab6b40b31dffd73ffc34bc2cef4aaaf74d2a75009e28b1da3744671112",
+    "celoscan": "https://celoscan.io/tx/0x0bcc87ab6b40b31dffd73ffc34bc2cef4aaaf74d2a75009e28b1da3744671112",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 208
+  },
+  {
+    "t": "2026-12-07T08:52:13.025Z",
+    "event": "textile.preview",
+    "label": "payout-lagos-cngn",
+    "status": "preview",
+    "buyAmount": "2936901303",
+    "buyFmt": "2936.901303 cNGN",
+    "takerPays": "2000000"
+  },
+  {
+    "t": "2026-12-07T08:52:14.311Z",
+    "event": "textile.firm",
+    "label": "payout-lagos-cngn",
+    "rfqId": "rfq_9a4JOEhD7RRBnSyn",
+    "takerPays": "2000000",
+    "buyAmount": "2936901303",
+    "buyFmt": "2936.901303 cNGN",
+    "expiresAt": "2026-12-07T08:54:13.000Z",
+    "reactor": "0xa9AA0a64769cBed4d3B1Ceb4Df01CdE915C235b3",
+    "taker": "0x22d66bD658ad8b5269998545719941479ef4478d"
+  },
+  {
+    "t": "2026-12-07T08:52:14.490Z",
+    "event": "sent",
+    "label": "payout-lagos-cngn-swap",
+    "txHash": "0x73c854c296a619321ef4d342f767efaeb422a389390be2e8c592c31da6b5be83",
+    "celoscan": "https://celoscan.io/tx/0x73c854c296a619321ef4d342f767efaeb422a389390be2e8c592c31da6b5be83",
+    "amount": "2.00",
+    "token": "USDT",
+    "buy": "cNGN",
+    "buyAmount": "2936.901303"
+  },
+  {
+    "t": "2026-12-07T08:52:16.002Z",
+    "event": "confirmed",
+    "label": "payout-lagos-cngn-swap",
+    "txHash": "0x73c854c296a619321ef4d342f767efaeb422a389390be2e8c592c31da6b5be83",
+    "celoscan": "https://celoscan.io/tx/0x73c854c296a619321ef4d342f767efaeb422a389390be2e8c592c31da6b5be83",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 2064
+  },
+  {
+    "t": "2026-12-07T08:52:16.185Z",
+    "event": "sent",
+    "label": "payout-lagos-cngn-transfer",
+    "txHash": "0x00e17f5bd70139a6b5edb66904264ca4b727ad9ef100804d18a19af83a03a990",
+    "celoscan": "https://celoscan.io/tx/0x00e17f5bd70139a6b5edb66904264ca4b727ad9ef100804d18a19af83a03a990",
+    "amount": "2936.901303",
+    "token": "cNGN",
+    "recipient": "contractor-lagos"
+  },
+  {
+    "t": "2026-12-07T08:52:18.293Z",
+    "event": "confirmed",
+    "label": "payout-lagos-cngn-transfer",
+    "txHash": "0x00e17f5bd70139a6b5edb66904264ca4b727ad9ef100804d18a19af83a03a990",
+    "celoscan": "https://celoscan.io/tx/0x00e17f5bd70139a6b5edb66904264ca4b727ad9ef100804d18a19af83a03a990",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 208
+  },
+  {
+    "t": "2026-12-07T08:52:18.695Z",
+    "event": "textile.preview",
+    "label": "payout-jakarta-idrx",
+    "status": "preview",
+    "buyAmount": "3707083",
+    "buyFmt": "37070.83 IDRX",
+    "takerPays": "2000000"
+  },
+  {
+    "t": "2026-12-07T08:52:20.977Z",
+    "event": "textile.firm",
+    "label": "payout-jakarta-idrx",
+    "rfqId": "rfq_ERq9GGhd-JL2AlAr",
+    "takerPays": "2000000",
+    "buyAmount": "3707083",
+    "buyFmt": "37070.83 IDRX",
+    "expiresAt": "2026-12-07T08:54:20.000Z",
+    "reactor": "0xa9AA0a64769cBed4d3B1Ceb4Df01CdE915C235b3",
+    "taker": "0x22d66bD658ad8b5269998545719941479ef4478d"
+  },
+  {
+    "t": "2026-12-07T08:52:21.363Z",
+    "event": "sent",
+    "label": "payout-jakarta-idrx-swap",
+    "txHash": "0x5bcd0fc55e8522c80afa1fd15777a964f155666cc4d410965676ce2743985b9f",
+    "celoscan": "https://celoscan.io/tx/0x5bcd0fc55e8522c80afa1fd15777a964f155666cc4d410965676ce2743985b9f",
+    "amount": "2.00",
+    "token": "USDT",
+    "buy": "IDRX",
+    "buyAmount": "37070.83"
+  },
+  {
+    "t": "2026-12-07T08:52:22.860Z",
+    "event": "confirmed",
+    "label": "payout-jakarta-idrx-swap",
+    "txHash": "0x5bcd0fc55e8522c80afa1fd15777a964f155666cc4d410965676ce2743985b9f",
+    "celoscan": "https://celoscan.io/tx/0x5bcd0fc55e8522c80afa1fd15777a964f155666cc4d410965676ce2743985b9f",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 3984
+  },
+  {
+    "t": "2026-12-07T08:52:23.050Z",
+    "event": "sent",
+    "label": "payout-jakarta-idrx-transfer",
+    "txHash": "0x7d33b58493bfeb0ed7c47b4dc68ab14a110e2b1cee102b6304a72baabf2327d6",
+    "celoscan": "https://celoscan.io/tx/0x7d33b58493bfeb0ed7c47b4dc68ab14a110e2b1cee102b6304a72baabf2327d6",
+    "amount": "37070.83",
+    "token": "IDRX",
+    "recipient": "contractor-jakarta"
+  },
+  {
+    "t": "2026-12-07T08:52:25.136Z",
+    "event": "confirmed",
+    "label": "payout-jakarta-idrx-transfer",
+    "txHash": "0x7d33b58493bfeb0ed7c47b4dc68ab14a110e2b1cee102b6304a72baabf2327d6",
+    "celoscan": "https://celoscan.io/tx/0x7d33b58493bfeb0ed7c47b4dc68ab14a110e2b1cee102b6304a72baabf2327d6",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 208
+  },
+  {
+    "t": "2026-12-07T08:52:25.137Z",
+    "event": "plan",
+    "step": "USDT transfer 2",
+    "to": "contractor-remote-usd",
+    "amount": "1.00"
+  },
+  {
+    "t": "2026-12-07T08:52:25.334Z",
+    "event": "sent",
+    "label": "payout-remote-usdt-1.00-b",
+    "txHash": "0x9301edc5be8397b72a5716769d88099f415013f6f92e99a03c6c74f086741f0e",
+    "celoscan": "https://celoscan.io/tx/0x9301edc5be8397b72a5716769d88099f415013f6f92e99a03c6c74f086741f0e",
+    "amount": "1.00",
+    "token": "USDT",
+    "recipient": "contractor-remote-usd"
+  },
+  {
+    "t": "2026-12-07T08:52:26.522Z",
+    "event": "confirmed",
+    "label": "payout-remote-usdt-1.00-b",
+    "txHash": "0x9301edc5be8397b72a5716769d88099f415013f6f92e99a03c6c74f086741f0e",
+    "celoscan": "https://celoscan.io/tx/0x9301edc5be8397b72a5716769d88099f415013f6f92e99a03c6c74f086741f0e",
+    "status": "success",
+    "tagged": true,
+    "inputLen": 208
+  },
+  {
+    "t": "2026-12-07T08:52:27.010Z",
+    "event": "done",
+    "balances": {
+      "CELO": "32.278141445794853188",
+      "USDT": "9.45933",
+      "USDC": "0",
+      "cNGN": "0",
+      "IDRX": "0"
+    },
+    "nonce": 11
+  }
+]
